@@ -1,0 +1,132 @@
+[
+  {
+    "orderId": "KSI-1001",
+    "customerName": "Kwame Mensah",
+    "orderDate": "2026-12-01",
+    "items": [
+      { "productName": "Rice 25kg bag", "quantity": 1, "unitPrice": 620.00 },
+      { "productName": "Frytol oil 3L", "quantity": 1, "unitPrice": 135.00 }
+    ]
+  },
+  {
+    "orderId": "KSI-1002",
+    "customerName": "Akosua Boateng",
+    "orderDate": "2026-12-01",
+    "items": [
+      { "productName": "Sachet water bag", "quantity": 12, "unitPrice": 12.00 }
+    ]
+  },
+  {
+    "orderId": "KSI-1003",
+    "customerName": "Yaw Asante",
+    "orderDate": "2026-12-01",
+    "items": [
+      { "productName": "Ideal milk tin", "quantity": 3, "unitPrice": 9.50 },
+      { "productName": "Sugar 1kg", "quantity": 1, "unitPrice": 25.00 }
+    ]
+  },
+  {
+    "orderId": "KSI-1004",
+    "customerName": "Ama Serwaa",
+    "orderDate": "2026-12-02",
+    "items": [
+      { "productName": "Milo tin 400g", "quantity": 10, "unitPrice": 52.00 }
+    ]
+  },
+  {
+    "orderId": "KSI-1005",
+    "customerName": "Kofi Agyeman",
+    "orderDate": "2026-12-02",
+    "items": [
+      { "productName": "Gari 5kg", "quantity": 2, "unitPrice": 45.00 }
+    ]
+  },
+  {
+    "orderId": "KSI-1006",
+    "customerName": "Kwame Mensah",
+    "orderDate": "2026-12-03",
+    "items": [
+      { "productName": "Sardines tin", "quantity": 24, "unitPrice": 15.00 }
+    ]
+  },
+  {
+    "orderId": "KSI-1007",
+    "customerName": "Akosua Boateng",
+    "orderDate": "2026-12-03",
+    "items": [
+      { "productName": "Palm oil 4L", "quantity": 2, "unitPrice": 120.00 },
+      { "productName": "Rice 25kg bag", "quantity": 1, "unitPrice": 620.00 }
+    ]
+  },
+  {
+    "orderId": "KSI-1008",
+    "customerName": "Efua Quansah",
+    "orderDate": "2026-12-03",
+    "items": [
+      { "productName": "Indomie carton", "quantity": 10, "unitPrice": 185.00 }
+    ]
+  },
+  {
+    "orderId": "KSI-1009",
+    "customerName": "Yaw Asante",
+    "orderDate": "2026-12-04",
+    "items": [
+      { "productName": "Ideal milk tin", "quantity": 10, "unitPrice": 9.50 }
+    ]
+  },
+  {
+    "orderId": "KSI-1010",
+    "customerName": "Kwame Mensah",
+    "orderDate": "2026-12-04",
+    "items": [
+      { "productName": "Frytol oil 3L", "quantity": 1, "unitPrice": 135.00 }
+    ]
+  },
+  {
+    "orderId": "KSI-1011",
+    "customerName": "   ",
+    "orderDate": "2026-12-02",
+    "items": [
+      { "productName": "Sugar 1kg", "quantity": 2, "unitPrice": 25.00 }
+    ]
+  },
+  {
+    "orderId": "KSI-1012",
+    "customerName": "Ama Serwaa",
+    "orderDate": "2026-12-32",
+    "items": [
+      { "productName": "Sachet water bag", "quantity": 2, "unitPrice": 12.00 }
+    ]
+  },
+  {
+    "orderId": "KSI-1013",
+    "customerName": "Kofi Agyeman",
+    "orderDate": "2026-12-03",
+    "items": []
+  },
+  {
+    "orderId": "KSI-1014",
+    "customerName": "Efua Quansah",
+    "orderDate": "2026-12-03",
+    "items": [
+      { "productName": "Milo tin 400g", "quantity": 0, "unitPrice": 52.00 },
+      { "productName": "Sardines tin", "quantity": 4, "unitPrice": -15.00 }
+    ]
+  },
+  {
+    "orderId": "KSI-1015",
+    "customerName": "Yaw Asante",
+    "orderDate": "2026-12-04",
+    "items": [
+      { "productName": "Gari 5kg", "quantity": 1, "unitPrice": "forty-five" }
+    ]
+  },
+  {
+    "orderId": "KSI-1002",
+    "customerName": "Ama Serwaa",
+    "orderDate": "2026-12-04",
+    "items": [
+      { "productName": "Palm oil 4L", "quantity": 1, "unitPrice": 120.00 }
+    ]
+  }
+]

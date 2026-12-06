@@ -1,0 +1,98 @@
+ORDER PROCESSING REPORT
+============================================================
+
+SUMMARY
+-------
+Orders read:      16
+Orders processed: 10
+Orders skipped:   6
+Total revenue:    GHS 4,436.80
+
+TOP 3 CUSTOMERS BY TOTAL SPENT
+------------------------------
+1. Efua Quansah           GHS 1,581.75  (1 order)
+2. Kwame Mensah           GHS 1,156.50  (3 orders)
+3. Akosua Boateng           GHS 910.80  (2 orders)
+
+SALES PER DAY
+-------------
+2026-12-01      GHS 889.80  (3 orders)
+2026-12-02      GHS 604.00  (2 orders)
+2026-12-03    GHS 2,697.75  (3 orders)
+2026-12-04      GHS 245.25  (2 orders)
+
+PROCESSED ORDERS
+----------------
+KSI-1001 | Kwame Mensah | 2026-12-01
+    Rice 25kg bag               1 x   GHS 620.00 =     GHS 620.00
+    Frytol oil 3L               1 x   GHS 135.00 =     GHS 135.00
+    Subtotal                                           GHS 755.00
+    Big order discount 10%                             -GHS 75.50
+    Final total                                        GHS 679.50
+
+KSI-1002 | Akosua Boateng | 2026-12-01
+    Sachet water bag           12 x    GHS 12.00 =     GHS 144.00
+    Subtotal                                           GHS 144.00
+    Bulk discount 5% on Sachet water bag                -GHS 7.20
+    Final total                                        GHS 136.80
+
+KSI-1003 | Yaw Asante | 2026-12-01
+    Ideal milk tin              3 x     GHS 9.50 =      GHS 28.50
+    Sugar 1kg                   1 x    GHS 25.00 =      GHS 25.00
+    Subtotal                                            GHS 53.50
+    Delivery fee                                        GHS 20.00
+    Final total                                         GHS 73.50
+
+KSI-1004 | Ama Serwaa | 2026-12-02
+    Milo tin 400g              10 x    GHS 52.00 =     GHS 520.00
+    Subtotal                                           GHS 520.00
+    Bulk discount 5% on Milo tin 400g                  -GHS 26.00
+    Final total                                        GHS 494.00
+
+KSI-1005 | Kofi Agyeman | 2026-12-02
+    Gari 5kg                    2 x    GHS 45.00 =      GHS 90.00
+    Subtotal                                            GHS 90.00
+    Delivery fee                                        GHS 20.00
+    Final total                                        GHS 110.00
+
+KSI-1006 | Kwame Mensah | 2026-12-03
+    Sardines tin               24 x    GHS 15.00 =     GHS 360.00
+    Subtotal                                           GHS 360.00
+    Bulk discount 5% on Sardines tin                   -GHS 18.00
+    Final total                                        GHS 342.00
+
+KSI-1007 | Akosua Boateng | 2026-12-03
+    Palm oil 4L                 2 x   GHS 120.00 =     GHS 240.00
+    Rice 25kg bag               1 x   GHS 620.00 =     GHS 620.00
+    Subtotal                                           GHS 860.00
+    Big order discount 10%                             -GHS 86.00
+    Final total                                        GHS 774.00
+
+KSI-1008 | Efua Quansah | 2026-12-03
+    Indomie carton             10 x   GHS 185.00 =   GHS 1,850.00
+    Subtotal                                         GHS 1,850.00
+    Bulk discount 5% on Indomie carton                 -GHS 92.50
+    Big order discount 10%                            -GHS 175.75
+    Final total                                      GHS 1,581.75
+
+KSI-1009 | Yaw Asante | 2026-12-04
+    Ideal milk tin             10 x     GHS 9.50 =      GHS 95.00
+    Subtotal                                            GHS 95.00
+    Bulk discount 5% on Ideal milk tin                  -GHS 4.75
+    Delivery fee                                        GHS 20.00
+    Final total                                        GHS 110.25
+
+KSI-1010 | Kwame Mensah | 2026-12-04
+    Frytol oil 3L               1 x   GHS 135.00 =     GHS 135.00
+    Subtotal                                           GHS 135.00
+    Final total                                        GHS 135.00
+
+SKIPPED ORDERS
+--------------
+#11 KSI-1011 - (no name): customer name is missing or empty
+#12 KSI-1012 - Ama Serwaa: order date is missing or not a valid yyyy-MM-dd date
+#13 KSI-1013 - Kofi Agyeman: order has no items
+#14 KSI-1014 - Efua Quansah: item 1 (Milo tin 400g): quantity must be more than 0 (was 0); item 2 (Sardines tin): unit price cannot be negative
+#15 KSI-1015 - Yaw Asante: item 1 (Gari 5kg): unit price is not a number
+#16 KSI-1002 - Ama Serwaa: duplicate order id 'KSI-1002'
+
